@@ -1,1 +1,1 @@
-Welcome to the FireMan wiki!
+Добро пожаловать на Wiki по игре FireMan!
