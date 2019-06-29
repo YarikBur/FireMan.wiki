@@ -1,5 +1,9 @@
 Добро пожаловать на Wiki по игре FireMan!
 
+Эта игра была изначально разработана для Ludum Dare 39.
+
+Страница на [Ludum dare](https://ldjam.com/events/ludum-dare/39/fireman) и на [GitHub'e](https://github.com/YarikBur/LD39)
+
 Здесь вы найдете справочную информацию по управлению и механикам игры.
 
 А так же:
